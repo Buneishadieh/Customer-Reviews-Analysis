@@ -49,6 +49,7 @@ We will also focus on collecting, preprocessing, analyzing, and modeling differe
 - Development of forecasting models.
 
 - Model evaluation.
+  
 ***Neural Network Modeling***
 
 - Data pre-processing and feature scaling.
