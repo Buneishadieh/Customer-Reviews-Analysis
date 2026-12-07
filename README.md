@@ -5,13 +5,15 @@
 3. Samwel Ojenge
 4. Carole Wambui
 5. Bunei Shadrack
+
 **Project Overview**
 
-In this project, we will be covering three main components, Natural Language Processing (NLP), Time Series Forecasting, and Neural Network Modelling.
+In this project, we will be covering three main components,Natural Language Processing (NLP), Time Series Forecasting, and Neural Network Modelling.
 
-We will also focuses on collecting, preprocessing, analyzing, and modeling different types of data to generate meaningful insights and support better decision-making.
+We will also focus on collecting, preprocessing, analyzing, and modeling different types of data to generate meaningful insights and support better decision-making.
 
 **Project Objectives**
+
 
 -Application of basic data science techniques to solve real world problems.
 
@@ -22,49 +24,53 @@ We will also focuses on collecting, preprocessing, analyzing, and modeling diffe
 -Insights generation from analysis of the patterns.
 
 **Project Tasks**
+
 *Natural Language Processing (NLP)*
 
--Cleaning and pre-processing of the data.
 
--Tokenization and removal of stop words.
+- Cleaning and pre-processing of the data.
 
--Feature extraction through TF-IDF.
+- Tokenization and removal of stop words.
 
--Word embedding using Word2Vec.
+- Feature extraction through TF-IDF.
+
+- Word embedding using Word2Vec.
 
 -Text classification using Naive Bayes
 
 *Time Series Forecasting*
--Data cleaning and exploration.
 
--Trend and pattern analysis.
+- Data cleaning and exploration.
 
--Visualization of time series.
+- Trend and pattern analysis.
 
--Development of forecasting models.
+- Visualization of time series.
 
--Model evaluation.
+- Development of forecasting models.
+
+- Model evaluation.
 *Neural Network Modeling*
--Data pre-processing and feature scaling.
 
--Neural network development and training.
+- Data pre-processing and feature scaling.
 
--Classification and regression.
+- Neural network development and training.
 
--Model evaluation.
+- Classification and regression.
+
+- Model evaluation.
 
 
 **Expected Project Outcomes**
+
 By completing this project, we aim to:
 
--Gain practical experience in NLP and text classification.
+- Gain practical experience in NLP and text classification.
 
--Understand time series analysis and forecasting.
+- Understand time series analysis and forecasting.
 
--Develop neural networks for classification and regression.
+- Develop neural networks for classification and regression.
 
 -Build and evaluate predictive models.
-
 
 -Strengthen teamwork and collaborative development skills.
 
@@ -72,4 +78,4 @@ By completing this project, we aim to:
 
 **Conclusions**
 
-This project provides practical experience in applying  techniques to text, time based, numerical, and image data. Through the three sub-topics, we aim to transform raw data into meaningful insights and reliable predictions that support informed organizational decision-making.
+This project provides practical experience in applying  techniques to text, time-based, numerical, and image data. Through the three sub-topics, we aim to transform raw data into meaningful insights and reliable predictions that support informed organizational decision-making.
