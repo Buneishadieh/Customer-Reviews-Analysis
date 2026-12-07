@@ -25,7 +25,7 @@ We will also focus on collecting, preprocessing, analyzing, and modeling differe
 
 **Project Tasks**
 
-*Natural Language Processing (NLP)*
+***Natural Language Processing (NLP)***
 
 
 - Cleaning and pre-processing of the data.
@@ -36,9 +36,9 @@ We will also focus on collecting, preprocessing, analyzing, and modeling differe
 
 - Word embedding using Word2Vec.
 
--Text classification using Naive Bayes
+- Text classification using Naive Bayes
 
-*Time Series Forecasting*
+***Time Series Forecasting***
 
 - Data cleaning and exploration.
 
@@ -49,7 +49,7 @@ We will also focus on collecting, preprocessing, analyzing, and modeling differe
 - Development of forecasting models.
 
 - Model evaluation.
-*Neural Network Modeling*
+***Neural Network Modeling***
 
 - Data pre-processing and feature scaling.
 
@@ -70,9 +70,9 @@ By completing this project, we aim to:
 
 - Develop neural networks for classification and regression.
 
--Build and evaluate predictive models.
+- Build and evaluate predictive models.
 
--Strengthen teamwork and collaborative development skills.
+- Strengthen teamwork and collaborative development skills.
 
 
 
